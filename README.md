@@ -1,2 +1,2 @@
 # Default
-Um pouco sobre nossos proetos e tecnologias utiliadas
+Um pouco sobre nossos projetos e tecnologias utiliadas
